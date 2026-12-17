@@ -50,7 +50,7 @@ export default function Services() {
         style={{
           display: 'flex',
           justifyContent: 'center',
-          gap: '40px',
+          gap: '50px',
           flexWrap: 'wrap',
           marginBottom: '30px'
         }}
